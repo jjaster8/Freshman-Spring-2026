@@ -1,2 +1,2 @@
-# Freshman-Spring-2026
-Code used throughout my first spring semester at RIT.
+# Sophmore-codes-26-27
+Code used throughout my sophomore year at RIT.
